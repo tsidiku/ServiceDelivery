@@ -1,0 +1,10 @@
+How to test:
+
+Run the app: flutter run -d windows.
+Sign in as a customer, request a shopper from Home (or Jobs).
+Switch to a shopper account (use the mock users), go to Jobs → Accept the pending request.
+Open the chat icon (customer Home or shopper Jobs) to add items and send messages — updates are in-memory and visible to both roles.
+Notes / next steps (optional):
+
+This is an in-memory demo; for real-time across devices use WebSockets / Firebase.
+I can: add persistent storage, improve UI/UX for the session, or wire real-time back-end syncing — which would you prefer next?
